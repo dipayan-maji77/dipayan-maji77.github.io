@@ -55,7 +55,7 @@ section{position:relative}
 <div id="prog"></div>
 <header class="top" id="top"><div class="wrap">
   <a class="logo" href="#home"><span class="mono">DM</span>Dipayan Maji</a>
-  <nav aria-label="Main"><a href="#services">Services</a><a href="#work">Work</a><a href="#price">Price</a><a href="#process">How it works</a><a href="#faq">FAQ</a></nav>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#skills">Skills</a><a href="#ads">Ads</a><a href="#work">Work</a><a href="#price">Price</a><a href="#process">How it works</a><a href="#faq">FAQ</a></nav>
   <a class="btn wa" data-wa="Hi Dipayan, I saw your website. I need help with " href="#">WhatsApp me</a>
 </div></header>
 
@@ -419,6 +419,147 @@ section{position:relative}
 </div></section>
 
 
+
+
+<style>
+#ads{background:var(--night);color:var(--cream)}
+#ads .lead{color:#C9BFB0}
+.ad-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:40px;perspective:1200px}
+.ad{border-radius:22px;overflow:hidden;background:#221E18;border:1px solid #2E2A23;transform:rotateX(8deg) translateY(30px);opacity:0;transition:transform 1s var(--ease),opacity 1s var(--ease)}
+.ad.in{transform:none;opacity:1}
+.ad img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;transition:transform 1.2s var(--ease)}
+.ad:hover img{transform:scale(1.04)}
+.ad figcaption{padding:16px 18px;display:flex;justify-content:space-between;gap:10px;align-items:center;font-size:14px;color:#C9BFB0}
+.ad figcaption b{color:#fff;font:700 16px Sora,sans-serif;display:block}
+.ad figcaption span.p{background:var(--mari);color:#1B1A17;font-weight:700;border-radius:999px;padding:6px 12px;white-space:nowrap;font-size:13px}
+.ad-note{margin-top:22px;font-size:13px;color:#9C9282}
+@media(max-width:900px){.ad-row{grid-template-columns:1fr;max-width:460px;margin-inline:auto}}
+</style>
+<section id="ads" class="pad"><div class="wrap">
+  <h2 class="rv">Sample ads I made</h2>
+  <p class="lead rv d1">Agency-style campaign posts, made with Nano Banana and finished by hand. Your shop could be next.</p>
+  <div class="ad-row">
+    <figure class="ad rv"><img src="img/ad-sweets.jpg" alt="Diwali offer ad for Mishti Mahal sweets with rosogolla and sandesh on a brass plate" loading="lazy"><figcaption><span><b>Mishti Mahal</b>Diwali campaign post</span><span class="p">₹300</span></figcaption></figure>
+    <figure class="ad rv d1"><img src="img/ad-gym.jpg" alt="New Year membership ad for Iron Den Fitness with dumbbells and orange light" loading="lazy"><figcaption><span><b>Iron Den Fitness</b>New Year offer post</span><span class="p">₹300</span></figcaption></figure>
+    <figure class="ad rv d2"><img src="img/ad-chai.jpg" alt="Chai Adda ad with kulhad chai and samosas" loading="lazy"><figcaption><span><b>Chai Adda</b>Combo offer post</span><span class="p">₹300</span></figcaption></figure>
+  </div>
+  <p class="ad-note rv">Concept work for made-up brands, to show my style. Agencies usually charge several times this for a single campaign post.</p>
+</div></section>
+
+<style>
+#skills{background:var(--paper)}
+.sk-tabs{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px}
+.sk-tabs button{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:10px 18px;font:600 15px "DM Sans",sans-serif;color:var(--ink);cursor:pointer;transition:all .3s var(--ease)}
+.sk-tabs button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.sk-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.sk{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;transition:transform .5s var(--ease),box-shadow .5s var(--ease),opacity .4s}
+.sk:hover{transform:translateY(-6px);box-shadow:0 30px 60px -34px rgba(27,26,23,.5)}
+.sk.hide{display:none}
+.mock{height:210px;position:relative;overflow:hidden;background:var(--mari-soft)}
+.sk .mock img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.sk:hover .mock img{transform:scale(1.06)}
+.sk .bd{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.sk .tg{font-size:12px;font-weight:700;color:var(--teal);letter-spacing:.02em}
+.sk h3{font-size:21px;line-height:1.2}
+.sk p{color:var(--muted);font-size:15px}
+.sk .tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.sk .tools span{font-size:12px;font-weight:600;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:4px 10px}
+.sk .ft{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:12px}
+.sk .ft b{font:700 17px Sora,sans-serif}
+.sk .ft a{font-weight:700;color:var(--teal);font-size:14px}
+.badge{position:absolute;left:12px;top:12px;background:rgba(27,26,23,.78);color:#fff;font-size:11px;font-weight:600;border-radius:999px;padding:4px 10px;z-index:2}
+/* css mockups */
+.m-dash{padding:16px;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:auto 1fr;gap:8px;background:#17140F;height:100%}
+.m-dash .kpi{background:#221E18;border-radius:10px;padding:8px;color:#F4EEE4;font:700 15px Sora,sans-serif}
+.m-dash .kpi small{display:block;font:500 10px "DM Sans";color:#B8AE9F}
+.m-dash .ch{grid-column:1/4;background:#221E18;border-radius:10px;display:flex;align-items:flex-end;gap:6px;padding:10px 12px}
+.m-dash .ch i{flex:1;background:linear-gradient(#F08A43,#E8772E);border-radius:4px 4px 0 0;height:20%;transition:height 1.1s var(--ease)}
+.in .m-dash .ch i{height:var(--h)}
+.m-crm{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:14px;height:100%;background:#D8EEEA}
+.m-crm .col{background:rgba(255,255,255,.7);border-radius:10px;padding:8px;display:flex;flex-direction:column;gap:6px}
+.m-crm .col b{font-size:11px;color:var(--teal)}
+.m-crm .card{background:#fff;border-radius:8px;padding:6px 8px;font-size:11px;box-shadow:0 2px 6px rgba(0,0,0,.06)}
+.m-crm .card.mv{animation:mv 4s var(--ease) infinite}
+@keyframes mv{0%,30%{transform:none}45%,85%{transform:translateX(calc(100% + 16px))}100%{transform:none}}
+.m-chat{background:#ECE5DD;height:100%;padding:14px;display:flex;flex-direction:column;gap:7px;font-size:12.5px}
+.m-chat .b{max-width:80%;padding:7px 10px;border-radius:10px;opacity:0;transform:translateY(8px)}
+.in .m-chat .b{animation:pop .5s var(--ease) forwards}
+.m-chat .u{background:#fff;align-self:flex-start}.m-chat .a{background:#DCF8C6;align-self:flex-end}
+.in .m-chat .b:nth-child(2){animation-delay:.6s}.in .m-chat .b:nth-child(3){animation-delay:1.2s}.in .m-chat .b:nth-child(4){animation-delay:1.8s}
+@keyframes pop{to{opacity:1;transform:none}}
+.m-voice{background:linear-gradient(135deg,#0F6E63,#12302C);height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;color:#fff}
+.m-voice .wave{display:flex;gap:4px;align-items:center;height:60px}
+.m-voice .wave i{width:5px;border-radius:3px;background:#FCE7D6;animation:wv 1s ease-in-out infinite}
+@keyframes wv{0%,100%{height:10px}50%{height:56px}}
+.m-voice small{font-size:13px;opacity:.85}
+.m-flow{background:#FBF7F0;height:100%;display:flex;align-items:center;justify-content:center;gap:8px;padding:14px;flex-wrap:wrap}
+.m-flow span{background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 10px;font-size:12px;font-weight:600;opacity:.25;transition:opacity .4s}
+.m-flow span.lit{opacity:1;border-color:var(--mari);box-shadow:0 0 0 3px var(--mari-soft)}
+.m-flow em{color:var(--mari);font-style:normal;font-weight:700}
+.m-li{background:#fff;height:100%;padding:16px;display:flex;flex-direction:column;gap:8px;font-size:12.5px}
+.m-li .h{display:flex;gap:8px;align-items:center}.m-li .h i{width:30px;height:30px;border-radius:50%;background:var(--mari)}
+.m-li .tx{line-height:1.5;min-height:58px}
+.m-li .re{display:flex;gap:14px;color:var(--muted);font-size:11.5px;border-top:1px solid var(--line);padding-top:8px;margin-top:auto}
+.m-cv{background:#F4EEE4;height:100%;display:flex;align-items:center;justify-content:center;gap:18px}
+.m-cv .ring{width:110px;height:110px;border-radius:50%;background:conic-gradient(var(--teal) calc(var(--v)*1%),#E6DDCF 0);display:grid;place-items:center;transition:--v 1s}
+.m-cv .ring b{width:84px;height:84px;border-radius:50%;background:#F4EEE4;display:grid;place-items:center;font:800 24px Sora,sans-serif}
+.m-cv ul{list-style:none;font-size:12.5px;display:grid;gap:6px}
+.m-cv li:before{content:"✓ ";color:var(--teal);font-weight:800}
+.m-audit{background:#fff;height:100%;padding:14px;font-size:12px;display:flex;flex-direction:column;gap:4px}
+.m-audit .r{display:grid;grid-template-columns:1.4fr 1fr 1fr;padding:6px 4px;border-bottom:1px solid #EFE7DA}
+.m-audit .r span:last-child{text-align:right;font-weight:700}
+.m-audit .cut{color:#9B3B22}.m-audit .keep{color:var(--teal)}
+.m-audit .sv{margin-top:auto;background:var(--teal-soft);border-radius:10px;padding:8px 10px;font:700 14px Sora,sans-serif;color:var(--teal)}
+.learnt{margin-top:56px;border-top:1px solid var(--line);padding-top:28px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.learnt b{font-size:14px;color:var(--muted);margin-right:6px}
+.learnt span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:13.5px;font-weight:600}
+@media(max-width:1000px){.sk-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.sk-grid{grid-template-columns:1fr}.mock{height:190px}}
+</style>
+<section id="skills" class="pad"><div class="wrap">
+  <h2 class="rv">Everything I can build for you</h2>
+  <p class="lead rv d1">14 services, all done with AI and checked by me. Starter prices while I build my portfolio, and a free sample first.</p>
+  <div class="sk-tabs rv d2" role="tablist">
+    <button class="on" data-f="all">All</button>
+    <button data-f="look">Look good</button>
+    <button data-f="found">Get found</button>
+    <button data-f="data">Numbers &amp; data</button>
+    <button data-f="auto">Automate</button>
+  </div>
+  <div class="sk-grid">
+
+    <article class="sk rv" data-c="look"><div class="mock"><span class="badge">AI sample frame</span><img src="img/film.jpg" alt="AI-made film frame of a gold necklace on maroon silk in warm light" loading="lazy"></div><div class="bd"><span class="tg">Look good</span><h3>AI ad films</h3><p>A 20–40 second cinematic ad for your shop or product: story, script, visuals and music.</p><div class="tools"><span>ChatGPT</span><span>Google Flow · Veo</span><span>Gemini</span></div><div class="ft"><b>from ₹1,500</b><a href="#" data-wa="Hi Dipayan, I want an AI ad film for my business.">Ask →</a></div></div></article>
+
+    <article class="sk rv d1" data-c="look"><div class="mock"><span class="badge">AI sample frame</span><img src="img/ugc.jpg" alt="A product box on a kitchen counter with a phone on a tripod ready to film" loading="lazy"></div><div class="bd"><span class="tg">Look good</span><h3>Product reels &amp; UGC-style ads</h3><p>Unboxing, review and product-showcase reels for Instagram and YouTube Shorts, made from your product photo.</p><div class="tools"><span>Higgsfield</span><span>Veo</span><span>CapCut</span></div><div class="ft"><b>from ₹800</b><a href="#" data-wa="Hi Dipayan, I want a product reel.">Ask →</a></div></div></article>
+
+    <article class="sk rv d2" data-c="look"><div class="mock"><img src="img/gym.jpg" alt="An orange offer poster on a gym wall" loading="lazy"></div><div class="bd"><span class="tg">Look good</span><h3>Posters &amp; Instagram posts</h3><p>Festival offers, menus and carousels in Bengali, Hindi or English, ready for WhatsApp status and print.</p><div class="tools"><span>Canva</span><span>Nano Banana</span></div><div class="ft"><b>from ₹300</b><a href="#" data-wa="Hi Dipayan, I want posters for my shop.">Ask →</a></div></div></article>
+
+    <article class="sk rv" data-c="found"><div class="mock"><img src="img/laptop.jpg" alt="A laptop showing a food shop website" loading="lazy"></div><div class="bd"><span class="tg">Get found</span><h3>Websites</h3><p>Designed in Google Stitch, built with AI Studio or Claude Code, hosted free. Menu, photos, map and a WhatsApp button.</p><div class="tools"><span>Stitch</span><span>AI Studio</span><span>Claude Code</span></div><div class="ft"><b>from ₹2,000</b><a href="#" data-wa="Hi Dipayan, I want a website.">Ask →</a></div></div></article>
+
+    <article class="sk rv d1" data-c="found"><div class="mock m-li"><div class="h"><i></i><b>Your post, your voice</b></div><div class="tx" data-type="Most shop owners think marketing is expensive. Mine cost ₹0 last month. Here is what changed 👇"></div><div class="re"><span>👍 248</span><span>💬 37</span><span>↻ 12</span></div></div><div class="bd"><span class="tg">Get found</span><h3>LinkedIn posts that sound like you</h3><p>I study your old posts, build a "write like me" skill, then write 8 posts a month you approve before they go out.</p><div class="tools"><span>Claude Skills</span></div><div class="ft"><b>₹1,000 / month</b><a href="#" data-wa="Hi Dipayan, I want LinkedIn posts written.">Ask →</a></div></div></article>
+
+    <article class="sk rv d2" data-c="found"><div class="mock m-cv"><div class="ring" style="--v:92"><b>92</b></div><ul><li>ATS keywords</li><li>Clean layout</li><li>Role-matched</li></ul></div><div class="bd"><span class="tg">Get found</span><h3>Resume, ATS check &amp; personal site</h3><p>A resume that passes job-portal filters, plus a one-page personal website and mock interview practice.</p><div class="tools"><span>Claude</span><span>ChatGPT</span></div><div class="ft"><b>from ₹300</b><a href="#" data-wa="Hi Dipayan, I want my resume fixed.">Ask →</a></div></div></article>
+
+    <article class="sk rv" data-c="data"><div class="mock"><span class="badge">AI sample image</span><img src="img/research.jpg" alt="A tablet showing a market research mind map on a desk" loading="lazy"></div><div class="bd"><span class="tg">Numbers &amp; data</span><h3>Market &amp; competitor research</h3><p>Who your competitors are, what customers complain about, prices in your area. As a report, slides, mind map or a short podcast.</p><div class="tools"><span>NotebookLM</span><span>Claude Research</span></div><div class="ft"><b>from ₹1,000</b><a href="#" data-wa="Hi Dipayan, I want market research for my business.">Ask →</a></div></div></article>
+
+    <article class="sk rv d1" data-c="data"><div class="mock m-dash"><div class="kpi"><small>Sales</small>₹4.8L</div><div class="kpi"><small>Profit</small>23%</div><div class="kpi"><small>Top item</small>Sweets</div><div class="ch"><i style="--h:40%"></i><i style="--h:55%"></i><i style="--h:48%"></i><i style="--h:70%"></i><i style="--h:62%"></i><i style="--h:85%"></i><i style="--h:92%"></i></div></div><div class="bd"><span class="tg">Numbers &amp; data</span><h3>Sales dashboards</h3><p>Send your sales sheet. Get charts, what sells best, where you lose money and what to do next, in Excel and slides.</p><div class="tools"><span>Julius AI</span><span>Excel</span><span>Claude</span></div><div class="ft"><b>from ₹1,500</b><a href="#" data-wa="Hi Dipayan, I want a sales dashboard.">Ask →</a></div></div></article>
+
+    <article class="sk rv d2" data-c="data"><div class="mock m-crm"><div class="col"><b>New lead</b><div class="card mv">Sharma Sweets</div><div class="card">Roy Gym</div></div><div class="col"><b>Follow-up</b><div class="card">Kulti Mart</div></div><div class="col"><b>Won ✓</b><div class="card">Bose Salon</div></div></div><div class="bd"><span class="tg">Numbers &amp; data</span><h3>Customer tracker (CRM)</h3><p>Every enquiry from WhatsApp, calls and Instagram in one place: who to follow up, money to collect, deals won.</p><div class="tools"><span>Claude</span><span>Google Sheets</span></div><div class="ft"><b>from ₹3,000</b><a href="#" data-wa="Hi Dipayan, I want a customer tracker.">Ask →</a></div></div></article>
+
+    <article class="sk rv" data-c="data"><div class="mock m-audit"><div class="r"><span>Canva Pro</span><span>Design</span><span class="keep">Keep</span></div><div class="r"><span>Old app plan</span><span>Unused</span><span class="cut">Cancel</span></div><div class="r"><span>2nd phone plan</span><span>Duplicate</span><span class="cut">Cancel</span></div><div class="sv">Saves ₹1,240 / month</div></div><div class="bd"><span class="tg">Numbers &amp; data</span><h3>Spreadsheet clean-up &amp; bill audit</h3><p>Messy sheets sorted and totalled. Bills and subscriptions checked so you stop paying for what you don't use.</p><div class="tools"><span>Excel</span><span>Google Sheets</span><span>Claude</span></div><div class="ft"><b>from ₹300</b><a href="#" data-wa="Hi Dipayan, I want my sheets cleaned.">Ask →</a></div></div></article>
+
+    <article class="sk rv d1" data-c="auto"><div class="mock m-chat"><div class="b u">Is kaju barfi available? Price?</div><div class="b a">Yes! ₹900/kg, fresh today 🙂 Want home delivery?</div><div class="b u">Yes, 1 kg to Neamatpur</div><div class="b a">Done ✓ Order saved. We'll call you to confirm.</div></div><div class="bd"><span class="tg">Automate</span><h3>AI assistant that knows your shop</h3><p>Answers customer questions from your own menu, prices and timings, in English, Hindi or Bengali.</p><div class="tools"><span>Claude Projects</span><span>NotebookLM</span></div><div class="ft"><b>from ₹2,000</b><a href="#" data-wa="Hi Dipayan, I want an AI assistant for my shop.">Ask →</a></div></div></article>
+
+    <article class="sk rv d2" data-c="auto"><div class="mock m-voice"><div class="wave"><i style="animation-delay:0s"></i><i style="animation-delay:.1s"></i><i style="animation-delay:.2s"></i><i style="animation-delay:.3s"></i><i style="animation-delay:.4s"></i><i style="animation-delay:.3s"></i><i style="animation-delay:.2s"></i><i style="animation-delay:.1s"></i><i style="animation-delay:0s"></i></div><small>"Namaste! Aapko kaunsa flavour chahiye?"</small></div><div class="bd"><span class="tg">Automate</span><h3>AI voice agent</h3><p>A voice that picks up calls, answers prices and timings, and takes bookings. Hindi and English.</p><div class="tools"><span>ElevenLabs</span></div><div class="ft"><b>from ₹5,000</b><a href="#" data-wa="Hi Dipayan, I want an AI voice agent.">Ask →</a></div></div></article>
+
+    <article class="sk rv" data-c="auto"><div class="mock m-flow" data-flow><span>Google Maps</span><em>→</em><span>Sheet of leads</span><em>→</em><span>Check website</span><em>→</em><span>Tailored offer</span><em>→</em><span>Email draft</span></div><div class="bd"><span class="tg">Automate</span><h3>Lead-finding &amp; outreach automation</h3><p>Finds businesses near you, lists them in a sheet and writes a tailored message for each. You approve before anything is sent.</p><div class="tools"><span>Claude Skills</span><span>Connectors</span></div><div class="ft"><b>from ₹2,000</b><a href="#" data-wa="Hi Dipayan, I want lead-finding automation.">Ask →</a></div></div></article>
+
+    <article class="sk rv d1" data-c="auto"><div class="mock m-chat" style="background:#EEF2F7"><div class="b u" style="background:#fff">New mail: "Need training for my team"</div><div class="b a" style="background:#D8EEEA">Found your price list in Drive. Free slots: Tue 11am, Wed 3pm.</div><div class="b a" style="background:#D8EEEA">Reply drafted. Send?</div><div class="b u" style="background:#fff">Yes ✓</div></div><div class="bd"><span class="tg">Automate</span><h3>Email, calendar &amp; files assistant</h3><p>Connects Gmail, Calendar and Drive so replies, meeting slots and documents are ready in minutes, waiting for your OK.</p><div class="tools"><span>Claude Connectors</span><span>Gmail</span><span>Drive</span></div><div class="ft"><b>from ₹1,500</b><a href="#" data-wa="Hi Dipayan, I want an email and calendar assistant.">Ask →</a></div></div></article>
+
+  </div>
+  <div class="learnt rv"><b>Trained at live workshops:</b><span>be10X · AI Side Income</span><span>Outskill · Claude AI Orchestration</span><span>AI Filmmakers Workshop</span><span>Unlocking Claude · Advanced AI Tools</span><span>AI Tools Workshop</span></div>
+</div></section>
+
 <style>
 #tools{background:var(--night);color:var(--cream)}
 #tools .lead{color:#C9BFB0}
@@ -507,6 +648,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 .fab{position:fixed;left:14px;right:14px;bottom:14px;z-index:40;display:none;justify-content:center;transform:translateY(120%);transition:transform .5s var(--ease)}
 .fab.show{transform:none}
 .fab .btn{width:100%;max-width:440px;min-height:54px}
+.pay{display:flex!important;gap:18px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px}
+.pay img{width:120px;height:auto;border-radius:12px;flex:none}
+.pay b{display:block;font:700 18px Sora,sans-serif;margin-bottom:4px}
+.pay .cp{margin-top:8px;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:7px 12px;font:600 13px "DM Sans",sans-serif;color:var(--teal);cursor:pointer;word-break:break-all;text-align:left}
 @media(max-width:860px){.ct{grid-template-columns:1fr}.fab{display:flex}}
 @media(min-width:861px){footer{padding-bottom:24px}}
 </style>
@@ -522,6 +667,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     <a href="https://www.linkedin.com/in/dipayan-maji" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><path d="M8 10.5v6M8 7.5v.01M12 16.5v-6M12 13a2.5 2.5 0 0 1 5 0v3.5"/></svg><span>linkedin.com/in/dipayan-maji<small>LinkedIn</small></span></a>
     <a href="https://www.upwork.com/freelancers/~01fdb31de73f75b511" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg><span>Hire me on Upwork<small>For international clients</small></span></a>
     <div><svg class="ico" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg><span>Kulti, West Bengal<small>Working online with clients anywhere</small></span></div>
+    <div class="pay"><img src="img/upi.png" alt="Google Pay UPI QR code for samareshch.maji@okhdfcbank" loading="lazy"><span><b>Pay by UPI</b>Only after you approve the final work.<br><button type="button" class="cp" data-copy="samareshch.maji@okhdfcbank">samareshch.maji@okhdfcbank · Copy</button></span></div>
   </div>
 </div></section>
 <footer><div class="wrap"><span>© 2026 Dipayan Maji</span><span>Sample projects use made-up business names. Photos and video made with Google AI tools.</span></div></footer>
@@ -592,6 +738,16 @@ document.querySelectorAll('.tilt').forEach(c=>{c.addEventListener('mousemove',e=
 document.querySelectorAll('.mag').forEach(b=>{b.addEventListener('mousemove',e=>{const r=b.getBoundingClientRect();b.style.transform='translate('+(e.clientX-r.left-r.width/2)*.18+'px,'+(e.clientY-r.top-r.height/2)*.25+'px)'});b.addEventListener('mouseleave',()=>{b.style.transform=''})});
 }
 
+
+
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',()=>{try{navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copied ✓'}catch(e){}}));
+// skills filter + mockup animations
+document.querySelectorAll('.sk-tabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.sk-tabs button').forEach(x=>x.classList.toggle('on',x===b));const f=b.dataset.f;document.querySelectorAll('.sk').forEach(c=>c.classList.toggle('hide',f!=='all'&&c.dataset.c!==f))}));
+const skio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const m=e.target;skio.unobserve(m);
+ const tx=m.querySelector('[data-type]');if(tx){const q=tx.dataset.type;let k=0;const iv=setInterval(()=>{tx.textContent=q.slice(0,++k);if(k>=q.length)clearInterval(iv)},28)}
+ if(m.hasAttribute('data-flow')){const sp=[...m.querySelectorAll('span')];let k=0;setInterval(()=>{sp.forEach((x,j)=>x.classList.toggle('lit',j===k%sp.length));k++},700)}
+}),{threshold:.4});
+document.querySelectorAll('.m-li,.m-flow').forEach(m=>skio.observe(m));
 
 // laptop zoom scene
 const zoom=document.getElementById('zoom'),zimg=document.getElementById('zimg'),zcap=document.getElementById('zcap'),scr2=document.getElementById('scr2'),scs=[...document.querySelectorAll('.sc')],zd=[...document.querySelectorAll('#zdots i')],url=document.getElementById('url');
