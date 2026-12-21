@@ -82,6 +82,23 @@ section{position:relative}
 .cue span{width:22px;height:36px;border:2px solid rgba(255,255,255,.6);border-radius:12px;position:relative}
 .cue span::after{content:"";position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:#fff;animation:sc 1.6s infinite}
 @keyframes sc{60%{transform:translateY(10px);opacity:0}}
+
+.mcue{display:none}
+@media(max-width:600px){
+.avail{margin-bottom:4px}
+@media(max-height:700px){.htxt .avail{display:none}.htxt h1{font-size:40px!important}.htxt .lead{font-size:15px;margin-top:12px}}
+.mcue{display:flex;flex-direction:column;align-items:center;gap:12px;margin:26px -22px 0;transition:opacity .4s,transform .4s}
+.mcue.gone{opacity:0;transform:translateY(20px);pointer-events:none}
+.sw{border:0;background:rgba(255,255,255,.94);color:#1B1A17;border-radius:999px;padding:10px 18px;display:flex;align-items:center;gap:10px;font:700 14px "DM Sans",sans-serif;box-shadow:0 10px 30px -10px rgba(0,0,0,.6);animation:nudge 2.2s var(--ease) infinite}
+.sw .ch{display:flex;flex-direction:column;height:18px;justify-content:center}
+.sw .ch em{display:block;width:8px;height:8px;border-left:2px solid var(--mari);border-top:2px solid var(--mari);transform:rotate(45deg);margin:-2px 0;animation:chev 1.2s infinite}
+.sw .ch em:nth-child(2){animation-delay:.15s}.sw .ch em:nth-child(3){animation-delay:.3s}
+@keyframes chev{0%,100%{opacity:.2}50%{opacity:1}}
+@keyframes nudge{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.qj{display:flex;gap:8px;overflow-x:auto;max-width:100%;padding:0 16px;scrollbar-width:none}
+.qj::-webkit-scrollbar{display:none}
+.qj a{flex:none;background:rgba(20,17,13,.72);backdrop-filter:blur(8px);color:#fff;border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:8px 13px;font-size:13px;font-weight:600;text-decoration:none}
+}
 @media(max-width:600px){.cue{display:none}.snd{right:14px;bottom:16px}}
 </style>
 <section id="home" aria-label="Introduction">
@@ -98,6 +115,8 @@ section{position:relative}
         <a class="btn or mag" data-wa="Hi Dipayan, I want a free sample for my business." href="#"><svg class="ico" viewBox="0 0 24 24"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/></svg>Get a free sample</a>
         <a class="btn gh mag" href="#work">See my work</a>
       </div>
+    <div class="mcue" id="mcue"><button type="button" class="sw" id="swbtn" aria-label="Scroll down to see my work"><b>Swipe up to see what I make</b><i class="ch"><em></em><em></em><em></em></i></button>
+      <nav class="qj" aria-label="Jump to"><a href="#skills">🎯 Services</a><a href="#why">🛒 Website demo</a><a href="#data3d">📊 3D data</a><a href="#ads">🎨 Ads</a><a href="#contact">💬 Contact</a></nav></div>
     </div>
     <button class="snd" id="snd" type="button" aria-pressed="false"><span class="bars"><i></i><i></i><i></i></span><span id="sndt">Sound off</span></button>
     <div class="cue" aria-hidden="true"><span></span>Scroll</div>
@@ -994,6 +1013,10 @@ document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',(
  new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){o.disconnect();setTimeout(()=>{if(!clean)doClean()},5000)}},{threshold:.6}).observe(viz);
 })();
 
+
+// mobile swipe hint
+(()=>{const m=document.getElementById('mcue');if(!m)return;const hide=()=>{if(scrollY>80)m.classList.add('gone');else m.classList.remove('gone')};addEventListener('scroll',hide,{passive:true});
+document.getElementById('swbtn').addEventListener('click',()=>{const t=document.getElementById('zoom')||document.getElementById('services');scrollTo({top:t.offsetTop+innerHeight*0.9,behavior:'smooth'})});})();
 // skills filter + mockup animations
 document.querySelectorAll('.sk-tabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.sk-tabs button').forEach(x=>x.classList.toggle('on',x===b));const f=b.dataset.f;document.querySelectorAll('.sk').forEach(c=>c.classList.toggle('hide',f!=='all'&&c.dataset.c!==f))}));
 const skio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const m=e.target;skio.unobserve(m);
